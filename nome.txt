@@ -1,0 +1,4 @@
+ECHO est  ativado.
+ECHO est  ativado.
+Kayky  
+ECHO est  ativado.

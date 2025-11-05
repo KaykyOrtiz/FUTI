@@ -1,0 +1,14 @@
+echo off
+FOR L %%i IN (1,1,10) DO (echox.bat)
+Set p nome=Digite seu nome
+Set p cep=Digite seu CEP
+color 50
+echo on
+echo %nome%  nome.txt
+echo %cep%  cepNome.txt
+echo off
+echo.
+echo.
+echo.
+pause
+cls

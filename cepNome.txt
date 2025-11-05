@@ -1,0 +1,4 @@
+ECHO est  ativado.
+ECHO est  ativado.
+06404059 
+ECHO est  ativado.
